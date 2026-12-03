@@ -4,3 +4,5 @@ inbox/*
 reference/
 .claude/settings.local.json
 .impeccable/config.local.json
+# 실제 자산 값이 든 시안. 공개 저장소·Pages에 올리지 않는다(2026-12-03 사용자 결정)
+outputs/2026-12-03-portfolio-dashboard-explore/
